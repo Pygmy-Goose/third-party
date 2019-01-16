@@ -19,6 +19,7 @@
 */
 #define SQLITE_CORE 1
 #define SQLITE_AMALGAMATION 1
+#define SQLITE_OMIT_LOAD_EXTENSION 1
 #ifndef SQLITE_PRIVATE
 # define SQLITE_PRIVATE static
 #endif
